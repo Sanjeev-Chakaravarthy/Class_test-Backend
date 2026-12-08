@@ -2,3 +2,7 @@ node_modules/
 package-lock.json
 
 config.bat
+
+# Local environment files
+.env
+.env.*.local
