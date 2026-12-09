@@ -9,6 +9,7 @@ const userSchema = new mongoose.Schema({
     },
     password: {
         type: String,
+        select: false,
     },
     dateOfBirth:{
         type: Date
